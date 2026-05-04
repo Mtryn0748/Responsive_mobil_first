@@ -103,16 +103,16 @@ function renderHome() {
     
     // GÜNÜN FIRSATI (Dokunulmadı, sadece görsel iyileştirme)
 const heroHTML = `
-    <div onclick="showPage('detail', 99)" class="m-4 bg-gradient-to-br from-accent-navy to-blue-600 rounded-3xl p-6 text-white flex items-center justify-between shadow-xl relative overflow-hidden cursor-pointer active:scale-95 transition-transform">
+    <div onclick="showPage('detail', 99)" class="m-4 bg-gradient-to-tr from-accent-navy to-blue-500 rounded-3xl p-6 text-white flex items-center justify-between shadow-xl relative overflow-hidden cursor-pointer active:scale-95 transition-transform">
         <div class="z-10 relative">
-            <span class="bg-yellow-400 text-accent-navy text-[10px] font-black px-2 py-1 rounded-full uppercase">Günün Fırsatı</span>
-            <h2 class="text-xl font-bold mt-2">Samsung Galaxy S24+</h2>
+            <span class="bg-yellow-400 text-accent-navy text-[10px] font-black px-2 py-1 rounded-full uppercase">Günün Fırsat Ürünü</span>
+            <h2 class="text-xl text-white underline font-bold mt-2">Samsung Galaxy S24+</h2>
             <div class="mt-2 flex items-baseline gap-2">
-                <span class="text-red-300 line-through text-xs">130.000 ₺</span>
+                <span class="text-red-500 line-through text-xs">130.000 ₺</span>
                 <span class="text-2xl font-black text-green-300">119.999 ₺</span>
             </div>
         </div>
-        <img src="https://images.samsung.com/is/image/samsung/p6pim/tr/2401/gallery/tr-galaxy-s24-s926-sm-s926bzaptur-539324683" 
+        <img src="resimler/s26+.jpg" 
              class="w-24 h-24 object-contain drop-shadow-2xl z-10" alt="S24+">
         <div class="absolute right-[-10px] top-[-10px] w-32 h-32 bg-white/10 rounded-full"></div>
     </div>
